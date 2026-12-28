@@ -1,0 +1,22 @@
+{
+  "name": "before-morrow",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "description": "A game.",
+  "dependencies": {
+    "@fontsource/im-fell-double-pica": "^6.0.0",
+    "@fontsource/im-fell-double-pica-sc": "^6.0.0",
+    "@fontsource/league-gothic": "^6.0.0",
+    "@fontsource/reenie-beanie": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "katex": "^0.19.2",
+    "three": "^0.170.0"
+  },
+  "author": "Revanth Kolla",
+  "license": "SEE LICENSE IN LICENSE"
+}

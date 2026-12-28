@@ -1,0 +1,6 @@
+# Before Morrow, Copyright (c) 2026 Revanth Kolla
+# AI training, fine-tuning, evaluation, dataset inclusion, and text and data
+# mining are not permitted. All such rights are reserved, including under
+# Article 4(3) of Directive (EU) 2019/790. See LICENSE.
+User-Agent: *
+Disallow: /

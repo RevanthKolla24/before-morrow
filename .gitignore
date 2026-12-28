@@ -1,0 +1,36 @@
+# Never publish
+private/
+docs/
+CLAUDE.md
+.claude/
+UPLOAD_PLAN.md
+*.save.json
+
+# Dependencies and caches
+node_modules/
+.npm/
+.cache/
+dist/
+coverage/
+*.tgz
+
+# Secrets and local config
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+
+# Logs, editors, operating systems
+*.log
+.vscode/
+.idea/
+*.swp
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# "Play Before Morrow.html" is a build output, but it is committed on purpose:
+# it is the file people open to play.
